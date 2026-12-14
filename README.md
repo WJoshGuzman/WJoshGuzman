@@ -1,9 +1,9 @@
 ## Hi there 👋 Josue
 
 ### :zap: Actividad Reciente
-<!--START_SECTION:activity-->
+<!--RECENT_SECTION:activity-->
 
-<!--END_SECTION:activity-->
+<!--RECENT_SECTION:last_update-->
 <!--
 **WJoshGuzman/WJoshGuzman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
